@@ -1,0 +1,21 @@
+{
+  "name": "qa-portfolio-playwright",
+  "version": "1.0.0",
+  "description": "UI and API test automation with Playwright, playwright-bdd and TypeScript, against public practice apps.",
+  "private": true,
+  "author": "Marcela Barrionuevo",
+  "license": "MIT",
+  "scripts": {
+    "test": "bddgen && playwright test",
+    "test:ui": "bddgen && playwright test --project=ui",
+    "test:api": "bddgen && playwright test --project=api",
+    "report": "playwright show-report",
+    "typecheck": "bddgen && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.0",
+    "@types/node": "22.4.1",
+    "playwright-bdd": "9.2.1",
+    "typescript": "5.5.4"
+  }
+}
